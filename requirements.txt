@@ -8,7 +8,7 @@ umongo==3.1.0
 requests==2.31.0
 beautifulsoup4==4.12.3
 git+https://github.com/Joelkb/cinemagoer@aca62692b6f0ca7ed9c70871bafd8b558c6ba6ec
-shortzy==0.4.0
+shortzy==0.0.8
 pytz==2024.1
 aiohttp==3.9.5
 
